@@ -71,6 +71,6 @@ AI 및 소프트웨어 기술을 활용하여 문제를 해결하고자 합니�
 | :--- | :--- |
 | 부산 청년 희망직종 분석 | 팀장으로 프로젝트 진행, PCA 및 K-means 군집분석을 활용한 지역별 희망직종 특성 분석 및 시각화 |
 | Kaggle AI 경진대회 | 이미지 분류 오류 원인 분석 및 AI 모델 성능 개선 (최종 점수 0.96753) |
-| [SSAFY 관통 프로젝트](https://github.com/heeheeeemm/project-complete) | 생성형 AI 기반 바이브 코딩을 활용한 웹 서비스 개발 및 기능 구현 |
+| [SSAFY 관통 프로젝트](https://github.com/heeheeeemm/project-complete) | 생성형 AI를 활용한 개인 프로젝트 12개 수행 및 서비스 구현 |
 
 ---
